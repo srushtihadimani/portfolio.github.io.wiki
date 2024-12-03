@@ -19,4 +19,4 @@ Algorithms are the backbone of computing and are deeply integrated into real-wor
 Search Engines: Algorithms like DFS and BFS are used for web crawling.
 Social Media: Graph algorithms help in friend recommendations and identifying communities.
 Finance: Algorithms optimize trading strategies, detect fraud, and predict market trends.
-Healthcare: Machine learning algorithms, based on this foundational knowledge, assist in disease detection and treatment planning.
+Healthcare: Machine learning algorithms, based on this foundational knowledge, assist in disease detection and treatment planning 
